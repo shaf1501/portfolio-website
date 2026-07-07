@@ -1,0 +1,31 @@
+<svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2130"/>
+      <stop offset="100%" stop-color="#232a3c"/>
+    </linearGradient>
+    <linearGradient id="acc2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#45e6c4"/>
+      <stop offset="100%" stop-color="#8b7cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#bg2)"/>
+  <!-- browser chrome -->
+  <rect x="60" y="60" width="480" height="280" rx="14" fill="#1c2231" stroke="#2a3446" stroke-width="1.5"/>
+  <rect x="60" y="60" width="480" height="36" rx="14" fill="#232a3c"/>
+  <circle cx="82" cy="78" r="5" fill="#f5b567" opacity="0.7"/>
+  <circle cx="100" cy="78" r="5" fill="#45e6c4" opacity="0.7"/>
+  <circle cx="118" cy="78" r="5" fill="#8b7cf6" opacity="0.7"/>
+  <!-- cards representing pet profiles -->
+  <rect x="80" y="120" width="130" height="90" rx="10" fill="url(#acc2)" opacity="0.18" stroke="#45e6c4" stroke-width="1"/>
+  <rect x="235" y="120" width="130" height="90" rx="10" fill="url(#acc2)" opacity="0.12" stroke="#8b7cf6" stroke-width="1"/>
+  <rect x="390" y="120" width="130" height="90" rx="10" fill="url(#acc2)" opacity="0.18" stroke="#45e6c4" stroke-width="1"/>
+  <circle cx="145" cy="155" r="18" fill="#45e6c4" opacity="0.5"/>
+  <circle cx="300" cy="155" r="18" fill="#8b7cf6" opacity="0.5"/>
+  <circle cx="455" cy="155" r="18" fill="#45e6c4" opacity="0.5"/>
+  <rect x="80" y="230" width="440" height="16" rx="8" fill="#1c2536"/>
+  <rect x="80" y="230" width="260" height="16" rx="8" fill="url(#acc2)" opacity="0.5"/>
+  <rect x="80" y="260" width="200" height="14" rx="7" fill="#1c2536"/>
+  <rect x="80" y="285" width="150" height="14" rx="7" fill="#1c2536"/>
+  <text x="60" y="352" font-family="monospace" font-size="13" fill="#97a2b8">Laravel · Blade · MySQL</text>
+</svg>

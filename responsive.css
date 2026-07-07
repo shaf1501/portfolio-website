@@ -1,0 +1,96 @@
+/* =========================================================
+   responsive.css — breakpoints: desktop -> laptop -> tablet -> mobile
+   ========================================================= */
+
+/* ---------- Laptop / small desktop ---------- */
+@media (max-width: 1180px){
+  .container{ padding: 0 24px; }
+  .hero-inner{ gap: 32px; }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 980px){
+  .nav-links{ display: none; }
+  .nav-toggle{ display: flex; }
+
+  .nav-links.open{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: var(--nav-h);
+    left: 0; right: 0;
+    background: rgba(22,27,39,0.97);
+    backdrop-filter: blur(20px);
+    padding: 24px 32px 32px;
+    gap: 4px;
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-links.open .nav-link{ padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 1rem; }
+  .nav-cta{ display: none; }
+
+  .hero-inner{
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: 20px;
+  }
+  .hero-text{ order: 2; }
+  .hero-visual{ order: 1; margin-bottom: 12px; }
+  .hero-desc{ margin-left: auto; margin-right: auto; }
+  .hero-actions{ justify-content: center; }
+  .eyebrow{ text-align: center; }
+
+  .about-grid{ grid-template-columns: 1fr; gap: 48px; }
+  .counters{ grid-template-columns: repeat(2, 1fr); }
+
+  .skills-grid{ grid-template-columns: repeat(2, 1fr); }
+  .projects-grid{ grid-template-columns: 1fr; }
+  .achieve-grid{ grid-template-columns: repeat(2, 1fr); }
+
+  .contact-grid{ grid-template-columns: 1fr; }
+
+  .section{ padding: 96px 0; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px){
+  .container{ padding: 0 20px; }
+
+  .nav-inner{ padding: 0 20px; }
+  .nav-links.open{ padding: 20px; }
+
+  .hero-title{ font-size: 2.1rem; }
+  .hero-role{ font-size: 1rem; }
+  .hero-actions{ flex-direction: column; align-items: stretch; }
+  .hero-actions .btn{ width: 100%; }
+
+  .scan-frame{ width: 78vw; }
+  .mask-tag{ display: none; }
+
+  .counters{ grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .counter-number{ font-size: 1.5rem; }
+
+  .skills-grid{ grid-template-columns: 1fr; }
+  .achieve-grid{ grid-template-columns: 1fr; }
+
+  .v-timeline{ padding-left: 30px; }
+  .v-dot{ left: -30px; width: 16px; height: 16px; }
+  .v-card{ padding: 22px 20px; }
+
+  .pub-card{ padding: 22px 20px; }
+
+  .contact-card, .contact-form{ padding: 26px 22px; }
+
+  .footer-inner{ flex-direction: column; text-align: center; }
+  .footer-socials{ order: 2; }
+
+  .back-to-top{ right: 16px; bottom: 16px; width: 42px; height: 42px; }
+
+  .section{ padding: 76px 0; }
+  .section-title{ font-size: 1.65rem; }
+}
+
+/* ---------- Very small phones ---------- */
+@media (max-width: 380px){
+  .hero-title{ font-size: 1.8rem; }
+  .counters{ grid-template-columns: 1fr 1fr; }
+}

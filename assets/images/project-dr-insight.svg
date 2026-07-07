@@ -1,0 +1,34 @@
+<svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2130"/>
+      <stop offset="100%" stop-color="#232a3c"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45e6c4"/>
+      <stop offset="100%" stop-color="#8b7cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#bg1)"/>
+  <g opacity="0.15" stroke="#45e6c4" stroke-width="1">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="140" x2="600" y2="140"/>
+    <line x1="0" y1="220" x2="600" y2="220"/>
+    <line x1="0" y1="300" x2="600" y2="300"/>
+  </g>
+  <!-- Retina scan circle -->
+  <circle cx="300" cy="190" r="120" fill="none" stroke="url(#acc1)" stroke-width="2" opacity="0.5"/>
+  <circle cx="300" cy="190" r="90" fill="none" stroke="#45e6c4" stroke-width="1.4" opacity="0.35" stroke-dasharray="4 6"/>
+  <circle cx="300" cy="190" r="60" fill="none" stroke="#8b7cf6" stroke-width="1.4" opacity="0.4"/>
+  <!-- Segmentation mask shapes -->
+  <path d="M260 150 Q300 120 340 150 Q360 190 330 220 Q300 240 270 220 Q240 190 260 150 Z" fill="#45e6c4" opacity="0.18"/>
+  <path d="M280 165 Q305 150 325 165 Q335 190 315 205 Q295 215 280 200 Q265 185 280 165 Z" fill="#8b7cf6" opacity="0.25" stroke="#8b7cf6" stroke-width="1"/>
+  <!-- corner brackets -->
+  <g stroke="#45e6c4" stroke-width="2" fill="none">
+    <path d="M40 40 h28 M40 40 v28"/>
+    <path d="M560 40 h-28 M560 40 v28"/>
+    <path d="M40 340 h28 M40 340 v-28"/>
+    <path d="M560 340 h-28 M560 340 v-28"/>
+  </g>
+  <text x="40" y="355" font-family="monospace" font-size="13" fill="#97a2b8">EfficientNet-U-Net // segmentation</text>
+</svg>

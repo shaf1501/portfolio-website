@@ -1,0 +1,26 @@
+<svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2130"/>
+      <stop offset="100%" stop-color="#212739"/>
+    </linearGradient>
+    <linearGradient id="acc3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b7cf6"/>
+      <stop offset="100%" stop-color="#45e6c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" fill="url(#bg3)"/>
+  <!-- layered stacked cards = "dynamic content" -->
+  <rect x="110" y="200" width="380" height="70" rx="12" fill="#232a3c" stroke="#2a3446" stroke-width="1"/>
+  <rect x="130" y="170" width="380" height="70" rx="12" fill="#252c40" stroke="#2a3446" stroke-width="1"/>
+  <rect x="90" y="130" width="380" height="80" rx="14" fill="url(#acc3)" opacity="0.15" stroke="url(#acc3)" stroke-width="1.5"/>
+  <circle cx="130" cy="170" r="14" fill="#45e6c4" opacity="0.6"/>
+  <rect x="155" y="158" width="220" height="10" rx="5" fill="#3a4560"/>
+  <rect x="155" y="176" width="150" height="8" rx="4" fill="#2a3446"/>
+  <g stroke="#45e6c4" stroke-width="1.5" opacity="0.5" fill="none">
+    <path d="M300 90 v20 M300 300 v-20"/>
+    <circle cx="300" cy="82" r="6"/>
+    <circle cx="300" cy="308" r="6"/>
+  </g>
+  <text x="60" y="352" font-family="monospace" font-size="13" fill="#97a2b8">Laravel MVC · dynamic rendering</text>
+</svg>
